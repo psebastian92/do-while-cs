@@ -1,0 +1,15 @@
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\bin\Debug\net10.0\doWhile.exe
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\bin\Debug\net10.0\doWhile.deps.json
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\bin\Debug\net10.0\doWhile.runtimeconfig.json
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\bin\Debug\net10.0\doWhile.dll
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\bin\Debug\net10.0\doWhile.pdb
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\doWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\doWhile.AssemblyInfoInputs.cache
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\doWhile.AssemblyInfo.cs
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\doWhile.csproj.CoreCompileInputs.cache
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\doWhile.sourcelink.json
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\doWhile.dll
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\refint\doWhile.dll
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\doWhile.pdb
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\doWhile.genruntimeconfig.cache
+C:\Users\Soporte\Documents\ProgramasCS\dowhile\obj\Debug\net10.0\ref\doWhile.dll
